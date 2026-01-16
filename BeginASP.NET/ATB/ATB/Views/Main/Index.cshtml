@@ -1,0 +1,42 @@
+﻿@using WebATB.Models.Users
+@model List<UserItemModel>  
+
+@{
+    Layout = "MainLayout"; // Не використовуємо Layout
+}
+
+<h1 class="text-center">Список Користувачів</h1>
+
+<table class="table table-striped-columns">
+    <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">ПІБ</th>
+            <th scope="col">ТЕЛЕФОН</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model)
+        {
+            <tr>
+                <th scope="row">1</th>
+                <td>@user.Name</td>
+                <td>@user.Phone</td>
+            </tr>
+        }
+        <tr>
+            <th scope="row">1</th>
+            <td>Мельник</td>
+            <td>МАтвій</td>
+            <td>@@(096)5252 52 52</td>
+        </tr>
+        <tr>
+            <th scope="row">2</th>
+            <td>УКраїнець</td>
+            <td>Байрактар</td>
+            <td>@@(098)6767 67 67</td>
+        </tr>
+        <tr>
+        </tr>
+    </tbody>
+</table>
